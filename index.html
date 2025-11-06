@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Webinar Registration Form</title>
+  <meta name="description" content="Register for our webinar and receive event details, timings, and materials.">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container" id="main">
+    <h1>Webinar Registration Form</h1>
+
+    <form id="webinarForm" action="submit.php" method="post" novalidate aria-describedby="form-instructions">
+      <p id="form-instructions" class="muted">Fields marked with <span aria-hidden="true">*</span> are required.</p>
+
+      <fieldset>
+        <legend>Participant Details</legend>
+
+        <div class="field">
+          <label for="fullname">Full Name <span aria-hidden="true">*</span></label>
+          <input id="fullname" name="fullname" type="text" required aria-required="true" />
+        </div>
+
+        <div class="field">
+          <label for="dob">Date of Birth <span aria-hidden="true">*</span></label>
+          <input id="dob" name="dob" type="date" />
+        </div>
+
+        <div class="field">
+          <label for="gender">Gender <span aria-hidden="true">*</span></label>
+          <select id="gender" name="gender" required>
+           <option value="">-- Select gender --</option>
+           <option value="Male">Male</option>
+           <option value="Female">Female</option>
+           <option value="Other">Other</option>
+           <option value="Prefer not to say">Prefer not to say</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="email">Email <span aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" required aria-required="true" />
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone <span aria-hidden="true">*</span></label>
+          <input id="phone" name="phone" type="tel" required aria-required="true" />
+        </div>
+
+        <div class="field">
+          <label for="organisation">Organization / Company <span aria-hidden="true">*</span></label>
+          <input id="organisation" name="organisation" type="text" required />
+        </div>
+
+        <div class="field">
+          <label for="jobtitle">Profession / Job Title <span aria-hidden="true">*</span></label>
+          <input id="jobtitle" name="jobtitle" type="text" required />
+        </div>
+
+        <div class="field">
+          <label for="city">City <span aria-hidden="true">*</span></label>
+          <input id="city" name="city" type="text" required />
+        </div>
+
+        <div class="field">
+          <label for="country">Country <span aria-hidden="true">*</span></label>
+          <input id="country" name="country" type="text" required />
+        </div>
+
+        <div class="field">
+          <label for="linkedin">LinkedIn Profile <span aria-hidden="true">*</span></label>
+          <input id="linkedin" name="linkedin" type="url" placeholder="https://linkedin.com/in/username" />
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Webinar Preferences <span aria-hidden="true">*</span></legend>
+
+        <div class="field">
+          <label for="topic">Webinar Topic <span aria-hidden="true">*</span></label>
+          <select id="topic" name="topic" required aria-required="true">
+            <option value="">-- Select topic --</option>
+            <option>Introduction to AI</option>
+            <option>Advanced Web Development</option>
+            <option>Cloud Computing Basics</option>
+            <option>Cybersecurity for Beginners</option>
+            <option>Machine Learning Fundamentals</option>
+            <option>Data Science Essentials</option>
+            <option>Blockchain Technology</option>
+            <option>DevOps Practices</option>
+            <option>Mobile App Development</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="session">Preferred Session <span aria-hidden="true">*</span></label>
+          <select id="session" name="session" required>
+            <option value="">-- Select session --</option>
+            <option value="Nov 15 - 10:00 AM">Nov 15 - 10:00 AM</option>
+            <option value="Nov 15 - 6:00 PM">Nov 15 - 6:00 PM</option>
+            <option value="Nov 16 - 9:00 AM">Nov 16 - 9:00 AM</option>
+         </select>
+        </div>
+
+        <div class="field">
+          <label for="attendance">Attendance Type <span aria-hidden="true">*</span></label>
+          <select id="attendance" name="attendance" required>
+            <option value="">-- Select attendance type --</option>
+            <option value="Live">Live</option>
+            <option value="Recording Only">Recording Only</option>
+         </select>
+        </div>
+
+        <div class="field">
+          <label for="language">Preferred Language <span aria-hidden="true">*</span></label>
+          <select id="language" name="language" required>
+            <option value="">-- Select language --</option>
+            <option>English</option>
+            <option>Hindi</option>
+            <option>Kannada</option>
+            <option>Tamil</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="experience">Experience Level <span aria-hidden="true">*</span></label>
+          <select id="experience" name="experience" required>
+            <option value="">-- Select level --</option>
+            <option>Student</option>
+            <option>Beginner</option>
+            <option>Intermediate</option>
+            <option>Expert</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="interests">Areas of Interest <span aria-hidden="true">*</span></label>
+          <select id="interests" name="interests" required>
+            <option value="">-- Select Interests --</option>
+            <option value="AI">Artificial Intelligence</option>
+            <option value="Web Development">Web Development</option>
+            <option value="Cybersecurity">Cybersecurity</option>
+            <option value="Cloud Computing">Cloud Computing</option>
+            <option value="Data Science">Data Science</option>
+            <option value="UI/UX Design">UI/UX Design</option>
+          </select>
+         </div>
+
+        <div class="field">
+          <label for="referral">How did you hear about us? <span aria-hidden="true">*</span></label>
+          <select id="referral" name="referral" required>
+            <option value="">-- Choose one --</option>
+            <option>Social Media</option>
+            <option>Email</option>
+            <option>Friend</option>
+            <option>Advertisement</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="questions">Questions / Comments <span aria-hidden="true">*</span></label>
+        <textarea id="questions" name="questions" rows="4" required></textarea>
+      </div>
+
+      <div class="field checkbox">
+        <label><input type="checkbox" name="recording" value="yes" /> Send me recording</label>
+      </div>
+
+      <div class="field checkbox">
+        <label><input type="checkbox" name="newsletter" value="yes" /> Subscribe to newsletter</label>
+      </div>
+
+      <div class="field checkbox">
+        <label><input type="checkbox" id="consent" name="consent" value="yes" required aria-required="true" /> I agree to the terms <span aria-hidden="true">*</span></label>
+      </div>
+
+      <div class="actions">
+        <button type="submit">Register</button>
+        <button type="reset" class="secondary">Reset</button>
+      </div>
+
+      <div id="errors" aria-live="polite"></div>
+    </form>
+  </main>
+</body>
+</html>
